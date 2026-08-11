@@ -39,7 +39,7 @@ fallback for title-only links — is unchanged from core.
 
 ### From a release zip
 
-1. Download `PlainUris.zip` from the [latest release](https://github.com/coret/PlainUris/releases/latest).
+1. Download `PlainUris.zip` from the [latest release](https://github.com/coret/Omeka-S-module-PlainUris/releases/latest).
 2. Unzip it into your Omeka S `modules/` directory, so the module lives at
    `modules/PlainUris/`.
 3. In the Omeka S admin, go to **Modules**, find **Plain URIs** and click
@@ -49,7 +49,7 @@ fallback for title-only links — is unchanged from core.
 
 ```bash
 cd /path/to/omeka-s/modules
-git clone https://github.com/coret/PlainUris.git PlainUris
+git clone https://github.com/coret/Omeka-S-module-PlainUris.git PlainUris
 ```
 
 Then install it from **Modules** in the admin as above.
