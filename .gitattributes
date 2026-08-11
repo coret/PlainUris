@@ -1,0 +1,6 @@
+# Files that should never end up in the release zip built with `git archive`.
+/.gitattributes export-ignore
+/.gitignore     export-ignore
+/.tx/           export-ignore
+*.pot           export-ignore
+*.po            export-ignore
